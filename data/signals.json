@@ -1,5 +1,21 @@
 [
   {
+    "id": "3c01c0a89f6d5bf1",
+    "title": "Ask (a Trailblazer’s) Slackbot",
+    "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+    "source": "Salesforce News",
+    "source_id": "salesforce-news",
+    "published_at": "2026-12-07T16:00:00+00:00",
+    "detected_on": "2026-12-07",
+    "domain": "AI platforms",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Advice for the agentic age from a columnist that always has the right context",
+    "automation": "rule-generated"
+  },
+  {
     "id": "31123906696f9a74",
     "title": "Billing contact email verification is now available",
     "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
