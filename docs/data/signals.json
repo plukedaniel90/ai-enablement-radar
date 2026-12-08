@@ -1,5 +1,37 @@
 [
   {
+    "id": "b7aa7c699d703d2c",
+    "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+    "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+    "source": "Salesforce News",
+    "source_id": "salesforce-news",
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "detected_on": "2026-12-08",
+    "domain": "AI platforms",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "db1bc2dc096bdd7f",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "detected_on": "2026-12-08",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "3c01c0a89f6d5bf1",
     "title": "Ask (a Trailblazer’s) Slackbot",
     "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
