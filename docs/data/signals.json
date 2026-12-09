@@ -1,5 +1,37 @@
 [
   {
+    "id": "e8ea22d6624d6157",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-09T16:00:00+00:00",
+    "detected_on": "2026-12-10",
+    "domain": "AI platforms",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "c43159503d20f68c",
+    "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
+    "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+    "source": "Salesforce News",
+    "source_id": "salesforce-news",
+    "published_at": "2026-12-09T14:30:00+00:00",
+    "detected_on": "2026-12-10",
+    "domain": "AI platforms",
+    "audience": "Commercial and customer-facing teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Expanded partnership enables sellers to work with Salesforce from the Gemini agent, improves bidirectional integrations between Slack and Gemini, and brings Tableau visualizations into Gemini, while preserving the security and governance settings of each platform",
+    "automation": "rule-generated"
+  },
+  {
     "id": "1fd163f956c4fc0c",
     "title": "Secret scanning for GitHub Actions workflow logs is generally available",
     "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
@@ -93,6 +125,22 @@
     "adoption_risk": "low",
     "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "d5c2f7d19c99304f",
+    "title": "GitHub Copilot in Visual Studio — November update",
+    "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+    "source": "GitHub Changelog",
+    "source_id": "github-changelog",
+    "published_at": "2026-12-07T23:47:58+00:00",
+    "detected_on": "2026-12-10",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog .",
     "automation": "rule-generated"
   },
   {
