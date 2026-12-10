@@ -1,5 +1,37 @@
 [
   {
+    "id": "34923a217c0805b5",
+    "title": "Severity filters for GitHub Copilot code review",
+    "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "source": "GitHub Changelog",
+    "source_id": "github-changelog",
+    "published_at": "2026-12-09T22:36:10+00:00",
+    "detected_on": "2026-12-10",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "6a5a99e9e410444b",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "source": "Google AI",
+    "source_id": "google-ai",
+    "published_at": "2026-12-09T22:30:00+00:00",
+    "detected_on": "2026-12-10",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "e8ea22d6624d6157",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
