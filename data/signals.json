@@ -80,6 +80,22 @@
     "automation": "rule-generated"
   },
   {
+    "id": "25f42dbec02a834c",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-10T12:00:00+00:00",
+    "detected_on": "2026-12-11",
+    "domain": "Governance",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Governance",
+    "adoption_risk": "high",
+    "recommended_response": "Brief administrators and update guardrails before broad adoption.",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "fbd0d30151a8a274",
     "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
     "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
