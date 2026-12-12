@@ -1,5 +1,21 @@
 [
   {
+    "id": "af9d8723a73b5aef",
+    "title": "Decision models in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "source": "GitHub Changelog",
+    "source_id": "github-changelog",
+    "published_at": "2026-12-12T20:14:56+00:00",
+    "detected_on": "2026-12-13",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
     "id": "07d44f08ef743071",
     "title": "GPT-6.3 Astra in GitHub Copilot",
     "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
