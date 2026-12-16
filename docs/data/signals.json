@@ -1,5 +1,21 @@
 [
   {
+    "id": "c78dddddba86b07d",
+    "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
+    "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+    "source": "Salesforce News",
+    "source_id": "salesforce-news",
+    "published_at": "2026-12-16T13:00:00+00:00",
+    "detected_on": "2026-12-16",
+    "domain": "CRM",
+    "audience": "Commercial and customer-facing teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Map the change to seller or customer workflows and test it with a pilot group.",
+    "summary": "Salesforce unveils a new marketing portfolio, including new solutions like AEO discovery and AI customer research, giving marketers new ways to understand and influence buying decisions. Ready-to-onboard marketing AI agents help businesses convert buying intent into revenue and continuously improve campaigns over time. December 16, 2026 – As AI fundamentally changes how customers discover, evaluate, […]",
+    "automation": "rule-generated"
+  },
+  {
     "id": "54cc0217f05e9424",
     "title": "On-demand secret scanning expands to VS Code Chat",
     "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
@@ -13,6 +29,22 @@
     "adoption_risk": "low",
     "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
     "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "94d2d3424e47a9cd",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "detected_on": "2026-12-16",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "automation": "rule-generated"
   },
   {
