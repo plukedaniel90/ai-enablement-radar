@@ -1,5 +1,21 @@
 [
   {
+    "id": "0029131e9221ece9",
+    "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+    "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+    "source": "Salesforce News",
+    "source_id": "salesforce-news",
+    "published_at": "2026-12-17T16:00:00+00:00",
+    "detected_on": "2026-12-17",
+    "domain": "Learning",
+    "audience": "Commercial and customer-facing teams",
+    "enablement_lens": "Skill",
+    "adoption_risk": "medium",
+    "recommended_response": "Convert the change into a short practice activity and manager reinforcement prompt.",
+    "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "7ad87c06bf0c58a5",
     "title": "GitHub Copilot is now generally available in Xcode",
     "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
