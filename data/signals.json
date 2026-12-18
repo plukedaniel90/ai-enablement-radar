@@ -1,5 +1,21 @@
 [
   {
+    "id": "aad78375d71e84f2",
+    "title": "Separate policy for Copilot in GitHub Mobile",
+    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "source": "GitHub Changelog",
+    "source_id": "github-changelog",
+    "published_at": "2026-12-18T13:32:36+00:00",
+    "detected_on": "2026-12-18",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
     "id": "9500c18c4f095159",
     "title": "Corrected VS Code agent counts in Copilot usage metrics",
     "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
@@ -29,6 +45,22 @@
     "adoption_risk": "low",
     "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
     "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
+    "id": "b5908393db0153c5",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "detected_on": "2026-12-18",
+    "domain": "CRM",
+    "audience": "Commercial and customer-facing teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Map the change to seller or customer workflows and test it with a pilot group.",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "automation": "rule-generated"
   },
   {
