@@ -1,5 +1,21 @@
 [
   {
+    "id": "d7ab761c058731c1",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-22T19:00:00+00:00",
+    "detected_on": "2026-12-23",
+    "domain": "CRM",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Map the change to seller or customer workflows and test it with a pilot group.",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "0656b5f9e81dcace",
     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
