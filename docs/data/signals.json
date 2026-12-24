@@ -1,5 +1,21 @@
 [
   {
+    "id": "5a8fef8191f34961",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "detected_on": "2026-12-24",
+    "domain": "AI platforms",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "d7ab761c058731c1",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
