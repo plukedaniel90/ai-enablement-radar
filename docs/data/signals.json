@@ -1,5 +1,21 @@
 [
   {
+    "id": "aa3d9d073d846e4b",
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "source": "GitHub Changelog",
+    "source_id": "github-changelog",
+    "published_at": "2026-12-24T19:35:18+00:00",
+    "detected_on": "2026-12-25",
+    "domain": "AI platforms",
+    "audience": "Developers and technical teams",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "low",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+    "automation": "rule-generated"
+  },
+  {
     "id": "5a8fef8191f34961",
     "title": "A Sonnet for Another Machine",
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
