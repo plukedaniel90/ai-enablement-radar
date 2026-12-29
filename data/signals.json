@@ -1,5 +1,21 @@
 [
   {
+    "id": "a7bdad8f5fc0fcd1",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "source": "Google AI",
+    "source_id": "google-ai",
+    "published_at": "2026-12-29T15:00:00+00:00",
+    "detected_on": "2026-12-30",
+    "domain": "AI platforms",
+    "audience": "Knowledge workers and people managers",
+    "enablement_lens": "Workflow adoption",
+    "adoption_risk": "medium",
+    "recommended_response": "Create an awareness brief, role-based examples, and a controlled hands-on trial.",
+    "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+    "automation": "rule-generated"
+  },
+  {
     "id": "aa3d9d073d846e4b",
     "title": "Automations cron trigger and more in Copilot for JetBrains",
     "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
